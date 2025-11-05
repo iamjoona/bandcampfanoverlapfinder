@@ -5,3 +5,11 @@ __pycache__/
 *$py.class
 src/__pycache__/
 */*/__pycache__/
+
+# Web version (Node.js)
+web/node_modules/
+web/.svelte-kit/
+web/build/
+web/.vercel/
+web/.netlify/
+web/dist/
